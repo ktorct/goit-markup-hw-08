@@ -1,0 +1,50 @@
+.occupation {
+  display: none;
+  @media (min-width: 1200px) {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.container.occupation {
+  padding-top: 0;
+}
+
+.occupation__list {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+.occupation__title {
+  text-align: center;
+  font-size: 36px;
+  letter-spacing: 3%;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.occupation__list-item {
+  position: relative;
+}
+
+.occupation__overlay {
+  background-image: linear-gradient(#2f303acc, #2f303acc);
+  position: absolute;
+  width: 100%;
+  height: 70px;
+  bottom: 4px;
+}
+
+.occupation__text {
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 3%;
+  text-transform: uppercase;
+  width: 100%;
+  padding: 27px 0;
+  text-align: center;
+}

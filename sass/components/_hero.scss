@@ -1,0 +1,55 @@
+.hero__title {
+  color: var(--primary-color);
+  font-weight: 900;
+  font-size: 26px;
+  line-height: 42px;
+  letter-spacing: 6%;
+  text-transform: uppercase;
+  text-align: center;
+  width: 480px;
+  margin-bottom: 30px;
+  @media (min-width: 1200px) {
+    font-size: 44px;
+    line-height: 60px;
+    width: 700px;
+  }
+}
+
+.button {
+  width: 200px;
+  height: 50px;
+  background-color: var(--button-color);
+  border-radius: 4px;
+  color: var(--primary-color);
+  border: none;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 6%;
+  cursor: pointer;
+}
+
+.hero {
+  background-image:
+    linear-gradient(#2f303a66, #2f303a66), url(../images/hero-mobile.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  min-width: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  @media (min-width: 768px) {
+    background-image:
+      linear-gradient(#2f303a66, #2f303a66), url(../images/hero-tablet.webp);
+  }
+  @media (min-width: 1200px) {
+    margin: 0 auto;
+    max-width: 1600px;
+    background-image:
+      linear-gradient(#2f303a66, #2f303a66), url(../images/hero-desktop.webp);
+    height: 600px;
+  }
+}
